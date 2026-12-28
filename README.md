@@ -1,5 +1,7 @@
 # Desert Bus Guitar Auto Player
 
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Desert-Bus-Guitar-Auto-Player-245149)](https://scriptblox.com/script/Desert-Bus-Guitar-Auto-Player-245149)
+
 MIDI-to-Advanced-Guitar auto player for **Desert Bus** (Roblox), with a Fluent GUI, dynamic **Auto BPM** detection per section, smart melody + bass + harmony voicing, and real OS keyboard input so the game actually plays and replicates notes.
 
 > **Important:** Desert Bus only plays guitar notes from real `InputBegan` keyboard events (which then fire the guitar's `RemoteEvent` to the server). The Roblox window **must stay focused** while playing — playback pauses automatically when you alt-tab.
